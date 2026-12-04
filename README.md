@@ -6,7 +6,7 @@
 
 | Jenjang | Status | Isi |
 |---|---|---|
-| [SMA](sma/README.md) | Tersedia (v0.1) | Jilid 0 (Fondasi), Jilid 1 (Dasar), Jilid 2, Jilid 3, Cheatsheet Teorema |
+| [SMA](sma/README.md) | Tersedia (v0.2) | Jilid 0 (Fondasi), Jilid 1 (Dasar), Jilid 2, Jilid 3, Cheatsheet Teorema |
 | [SMP](smp/README.md) | Belum tersedia | |
 
 ## Unduh

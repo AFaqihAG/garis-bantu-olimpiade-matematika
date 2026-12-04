@@ -2,8 +2,8 @@
 
 | Jilid | Isi | Status |
 |---|---|---|
-| Jilid 0 | Fondasi | Tersedia (v0.1) |
-| Jilid 1 | Dasar | Tersedia (v0.1) |
+| Jilid 0 | Fondasi | Tersedia (v0.2) |
+| Jilid 1 | Dasar | Tersedia (v0.2) |
 | Jilid 2 | | Belum tersedia |
 | Jilid 3 | | Belum tersedia |
 | Cheatsheet Teorema | Ringkasan teorema | Belum tersedia |
